@@ -25,22 +25,14 @@ breathes — the pressure answer is not one number.</p>
 <h2>The figures</h2>
 
 <ul>
-  <li><strong>SCR 15 L/min</strong> (the app's Light tier) — 40 bar<sup>*</sup> from a
-  15-litre steel, 46 bar from an aluminium 80.</li>
-  <li><strong>SCR 20 L/min</strong> (Typical — the default a diver gets on "Skip for
-  now") — 45 bar from a 15-litre steel, 61 bar from an aluminium 80.</li>
-  <li><strong>SCR 27 L/min</strong> (Heavy) — 61 bar from a 15-litre steel, 82 bar from an
-  aluminium 80.</li>
+  <li><strong>SCR 15 L/min (Light):</strong> 40 bar in a 15-litre steel, 50 bar in an aluminium 80.</li>
+  <li><strong>SCR 20 L/min (Typical):</strong> 50 bar in a 15-litre steel, 70 bar in an aluminium 80.</li>
+  <li><strong>SCR 27 L/min (Heavy):</strong> 70 bar in a 15-litre steel, 90 bar in an aluminium 80.</li>
 </ul>
 
-<p><sup>*</sup>40 bar is the app's floor — the arithmetic alone gives 33.7. Minimum gas
-never prints below it, whatever the SCR.</p>
+<p>The app rounds minimum gas up to the next 10 bar and starts it at 40 bar.</p>
 
-<p>Same depth, same two divers, same ascent: a heavier breather needs more, and the
-aluminium 80 needs more bar than the 15-litre steel at every tier, because the smaller
-cylinder holds less gas per bar. At the Typical rate the steel cylinder needs less than
-the 50 bar habit and the aluminium 80 needs more — the habit is not conservative for
-every cylinder, which is the point the app was built to make.</p>
+<p>A heavier breather needs more gas, and a smaller cylinder needs more bar to hold the same litres.</p>
 
 <h2>Inputs used</h2>
 
@@ -50,8 +42,8 @@ every cylinder, which is the point the app was built to make.</p>
   surface)</li>
   <li>Cylinders: single 15-litre steel (232 bar) and single aluminium 80 / 11.1-litre
   (207 bar)</li>
-  <li>SCR: 15, 20 and 27 L/min — the app's Light, Typical and Heavy tiers</li>
-  <li>Two divers sharing one supply, at the reserve's own ascent rate</li>
+  <li>SCR: 15, 20 and 27 L/min, the app's Light, Typical and Heavy</li>
+  <li>Two divers sharing one supply, with one minute at 30 m before going up</li>
 </ul>
 
 <p>Minimum gas does not depend on your gas strategy (thirds, halves or all-usable) — it
@@ -60,12 +52,7 @@ cylinder. It does depend on your SCR, and on conditions such as a current that r
 Open Rec Dive Planner, set the depth to 30 m, pick a cylinder and an SCR of 20 L/min, and the
 app prints the Typical row above.</p>
 
-<p class="dim">Source: the app's own pinned test suite for the figures it is sold on
-(<code>PublishedReserveFiguresTests.thirtyMetres</code>), matching the corrected 30 m
-figures in the App Store description.</p>
-
-<p>Your training, your gauge and your computer decide the dive. This is pre-dive
-arithmetic, not a dive computer, and it does not make any dive safe.</p>
+<p>Your training, your gauge and your computer decide the dive.</p>
 
 <footer>
   <p>&copy; 2026 Rustam Ismailov</p>
