@@ -1,6 +1,5 @@
 /* Written by diver_today/tools/app-site-style.py: the look every Diver.Today page shares. Change it there. */
-:root { color-scheme: light dark; --page: #f1f6f6; --card: #fff; --rule: #d3e0e0; --tile: #e1eeee; --water: #cde8e6; --band: #0a4f52; --band-2: #bfe6e3; --ink: #0b1d1e; --dim: #46595a; --accent: #0a6e70; --on-accent: #fff; }
-@media (prefers-color-scheme: dark) { :root { --page: #081314; --card: #101f20; --rule: #243a3b; --tile: #162b2c; --water: #12383a; --band: #073a3d; --band-2: #bfe6e3; --ink: #eef7f7; --dim: #a3b8b9; --accent: #5fd0cc; --on-accent: #061516; } }
+:root { color-scheme: only light; --page: #f1f6f6; --card: #fff; --rule: #d3e0e0; --tile: #e1eeee; --water: #cde8e6; --band: #0a4f52; --band-2: #bfe6e3; --ink: #0b1d1e; --dim: #46595a; --accent: #0a6e70; --on-accent: #fff; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body { margin: 0; padding: 0 20px 72px; background: var(--page); color: var(--ink); font: 400 20px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
@@ -44,5 +43,4 @@ footer a { color: inherit; }
 @media (max-width: 560px) { .cta a { display: flex; justify-content: center; } ul, ol { padding: 4px 20px; border-radius: 24px; } }
 
 body.ccr { --page: #f3f5f8; --card: #fff; --rule: #dce1e8; --tile: #e8edf5; --water: #dce6f3; --band: #12305f; --band-2: #bfd3f2; --ink: #0c1626; --dim: #4a5568; --accent: #1f4380; --on-accent: #fff; }
-@media (prefers-color-scheme: dark) { body.ccr { --page: #0a0f18; --card: #131b29; --rule: #2a3447; --tile: #1b2638; --water: #1c2f4e; --band: #0d2346; --band-2: #bfd3f2; --ink: #f2f5fa; --dim: #a9b4c6; --accent: #8db0e6; --on-accent: #0a0f18; } }
 body.ccr header::before { background-image: url(/img/ccr-planner.png); }
